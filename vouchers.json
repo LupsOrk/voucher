@@ -19,7 +19,7 @@
     {
       "id": "V003",
       "hash": "aa627f5e607ff6727811fc9054a9ea6c1367c6499f58c4bd462065dec7823af5",
-      "active": true,
+      "active": false,
       "expires": "2026-12-14",
       "hwid": "",
       "note": "mamat"
