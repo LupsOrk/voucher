@@ -39,6 +39,14 @@
       "expires": "2026-12-14",
       "hwid": "CFB0-CDF1-D05D",
       "note": "budi"
+    },
+    {
+      "id": "V006",
+      "hash": "368287ad5962a6e99bd39cd289e22eb46d21139c3fe92c5f6e735b7b4faa880f",
+      "active": true,
+      "expires": "2026-12-14",
+      "hwid": "CFB0-CDF1-D05A",
+      "note": "budi"
     }
   ]
 }
