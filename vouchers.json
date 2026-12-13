@@ -47,6 +47,15 @@
       "expires": "2026-12-14",
       "hwid": "CFB0-CDF1-D05A",
       "note": "budi"
+    },
+    {
+      "id": "V007",
+      "hash": "227afc0676970b6735f9e23ee48ed0514b93a0de64a052be12eee558f79dfc9e",
+      "active": true,
+      "expires": "2026-12-15",
+      "hwid": "",
+      "api": "api1",
+      "note": "budi"
     }
   ],
   "apis": {
