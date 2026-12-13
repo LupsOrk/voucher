@@ -27,7 +27,7 @@
     {
       "id": "V004",
       "hash": "b6f0282766a7a209d5f09044ccb4d010d93faf15b84333b1b69056e6aa9a882d",
-      "active": true,
+      "active": false,
       "expires": "2026-12-14",
       "hwid": "",
       "note": "budi"
