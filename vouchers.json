@@ -56,6 +56,15 @@
       "hwid": "",
       "api": "api1",
       "note": "budi"
+    },
+    {
+      "id": "V008",
+      "hash": "46f9bd5ae3012340bd63dbe73baa909ef3c1fa1fcaf60537d3d646a39950a5e6",
+      "active": true,
+      "expires": "2026-12-15",
+      "hwid": "",
+      "api": "api1",
+      "note": "nara"
     }
   ],
   "apis": {
